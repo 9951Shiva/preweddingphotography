@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography</title>
+    <link rel="stylesheet" href="css/contact.css">
+    <!-- <script src="javaScript/photography.js"></script> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=double_arrow" />
+  </head>
+<body>
+    
+    <nav class="navbar">
+      <div class="nav-container">
+          <div class="logo">SUBTLE STORIES</div>
+              <div class="menu-toggle">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+              </div>
+              <ul class="nav-links">
+                  <li><a href="index.html">Home</a></li>
+                  <li><a href="about.html">Behind the Lens</a></li>
+                  <li><a href="blog.html">Journal</a></li>
+                  <li><a href="contact.html">Talk to Us</a></li>
+                  <li><a href="https://www.styleasing.in/">Styling Partner</a></li>
+                  <li class="mobile-only">
+                      <a href="tel:919876543210" target="_blank">
+                          <button class="call">Contact Immediately</button>
+                      </a>
+                  </li>
+                  <li class="mobile-only">
+                      <div class="social-icons">
+                          <a href="#"><i class="fab fa-facebook-f"></i></a>
+                          <a href="#"><i class="fab fa-instagram"></i></a>
+                          <a href="#"><i class="fab fa-twitter"></i></a>
+                      </div>
+                  </li>
+              </ul>
+      </div>
+    </nav>
+
+    <div class="container">
+      <div class="map-container">
+          <h2 style="color: #f76c0a; text-align: center;">Get in Touch</h2>
+          <div class="map-column">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3808.2808394210138!2d78.54050477493381!3d17.350214183530674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb991912482d95%3A0xb27f7bfb70dfa88a!2sMy%20Memory%20Maker%20%7C%20Baby%2C%20Maternity%20%26%20Wedding%20Photographes%20in%20Hyderabad!5e0!3m2!1sen!2sin!4v1744623384088!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+      </div>
+      <div class="location-container">
+          <div class="contact-info">
+              <h2 style="color: #f76c0a;">Let’s Start Your Pre-Wedding Story</h2>
+              <p>
+                  We’d love to be a part of your special journey! Whether you're planning a dreamy pre-wedding shoot, want to explore outfit options, or simply have questions — we're here for you.
+              </p>
+          </div>
+          <div class="grid-wrapper">
+            <!-- First Row with 2 columns -->
+              <div class="row">
+                <div class="column">📍 Our Office <br>
+                  My Memory Maker <br>
+                  Plot no.17, Janapriya Colony, LB Nagar, Hyderabad.
+                </div>
+                <div class="column">📞 Call / WhatsApp <br>
+                    ‪+91-8686 365 365‬ <br>
+                    (Available 10 AM – 8 PM)
+                  </div>
+              </div>
+            
+                <!-- Second Row with 1 full-width column -->
+                <div class="row1">
+                  <div class="column full-width">
+                    🗓 Book a Shoot <br>
+                    Want to check our availability or plan your concept shoot? <br>
+                    Click below to schedule a free consultation. <br>
+                    
+                    👉 Book No</div>
+                </div>
+              </div>
+          </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p> &copy; <span id="year"></span> 2025 <a href="https://rishidharvanga.in/">Rishidhar Vanga</a> All rights reserved.</p>
+      </div>
+    </div>
+    <a href="https://wa.me/919999999999?text=Hello%20there%2C%20I%20want%20to%20chat%20with%20you!"
+            class="whatsapp-float"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Chat with us on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script>
+            AOS.init({
+                duration: 1000,
+                once: true,
+                offset: 100
+            });
+
+            // Menu Toggle
+            document.querySelector('.menu-toggle').addEventListener('click', function() {
+                this.classList.toggle('active');
+                document.querySelector('.nav-links').classList.toggle('active');
+            });
+
+            // Update year
+            document.getElementById('year').textContent = new Date().getFullYear();
+        </script>
+</body>
+</html>
